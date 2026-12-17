@@ -2,30 +2,18 @@
 
 <p align="center"><img src="assets/cover.jpg" width="100%" alt="Miniature City Atlas · Three travel covers for Tang County, Baoding and Beijing, rising from paper maps"></p>
 
-<p align="center"><strong>Send your AI assistant the name of your hometown. Get back a miniature map of its streets and the people who use them.</strong></p>
-<p align="center"><a href="SKILL.md">Open the skill</a>　 · 　<a href="https://github.com/xiaokangxxs/xiaokangxxs-miniature-city-atlas/archive/refs/heads/main.zip">Download ZIP</a>　 · 　<a href="references/field-notes.md">Field notes</a>　 · 　<a href="references/lettering.md">Lettering</a></p>
-
-## First edition · Leaving Tang County
-
-I started in Tang County, my hometown in Hebei. The tricky part was a single road. Follow the thin line of ink across the paper to the breakfast stall by the lake. At the foot of the hill, it turns into stone steps.
-
-<p align="center">
-  <a href="examples/tang-county.png"><img width="32%" src="examples/tang-county.png" alt="Tang County · Steps on Qingdu Mountain lead down to Tangyao Ancient Town by Yaomu Lake"></a>
-  <a href="examples/baoding.png"><img width="32%" src="examples/baoding.png" alt="Baoding · The courtyards of the Zhili Governor’s Office and the curved banks of the Ancient Lotus Pond"></a>
-  <a href="examples/beijing.png"><img width="32%" src="examples/beijing.png" alt="Beijing · From the Drum Tower towards Jingshan and the Forbidden City"></a>
-</p>
-
-<p align="center"><a href="examples/tang-county.png">01　Tang County</a>　 · 　<a href="examples/baoding.png">02　Baoding</a>　 · 　<a href="examples/beijing.png">03　Beijing</a><br><sub>Click a cover for the full image　/　1086 × 1448 px　/　3:4 portrait PNG</sub></p>
+<p align="center"><strong>Give your AI assistant a place name. Let a town rise from the paper.</strong></p>
+<p align="center"><a href="SKILL.md">Open the skill</a>　 · 　<a href="https://github.com/xiaokangxxs/xiaokangxxs-miniature-city-atlas/archive/refs/heads/main.zip">Download ZIP</a>　 · 　<a href="references/field-notes.md">Northern field notes</a>　 · 　<a href="references/field-notes-south.md">Southern field notes</a>　 · 　<a href="references/lettering.md">Lettering</a></p>
 
 ## Try your hometown
 
-**Miniature City Atlas is a set of art direction instructions for AI assistants.** Copy the body of [SKILL.md](SKILL.md), written in Chinese, into an assistant that can generate and inspect images. Your next message can be as short as:
+Open an image-capable AI assistant. Give it the instructions in [SKILL.md](SKILL.md) once, then send a place name. Your next message can be as short as:
 
 ```text
 Tang County
 ```
 
-A street, an island or a scenic area works too. The assistant picks landmarks, plans three scenes of everyday life, then makes, typesets and checks a single finished cover. Web access helps verify names, bearings and coordinates. The repository contains no image model and asks for no API key.
+The skill is written in Chinese and takes the name of a city, street, island or scenic area. The assistant picks landmarks, plans three scenes of everyday life, then makes, typesets and checks a single finished cover. Web access helps verify names, bearings and coordinates. The repository contains no image model and asks for no API key.
 
 <details>
 <summary><strong>Install from the command line or import the folder</strong></summary>
@@ -46,6 +34,31 @@ Python is only needed if you want to use the optional [transparent type layer he
 
 </details>
 
+## 01 / Northern edition
+
+I started in Tang County, my hometown in Hebei. The tricky part was a single road. Follow the thin line of ink across the paper to the breakfast stall by the lake. At the foot of the hill, it turns into stone steps.
+
+<p align="center">
+  <a href="examples/tang-county.png"><img width="32%" src="assets/gallery/tang-county.jpg" alt="Tang County · Steps on Qingdu Mountain lead down to Tangyao Ancient Town by Yaomu Lake"></a>
+  <a href="examples/baoding.png"><img width="32%" src="assets/gallery/baoding.jpg" alt="Baoding · The courtyards of the Zhili Governor’s Office and the curved banks of the Ancient Lotus Pond"></a>
+  <a href="examples/beijing.png"><img width="32%" src="assets/gallery/beijing.jpg" alt="Beijing · From the Drum Tower towards Jingshan and the Forbidden City"></a>
+</p>
+
+<p align="center"><a href="examples/tang-county.png">01　Tang County</a>　 · 　<a href="examples/baoding.png">02　Baoding</a>　 · 　<a href="examples/beijing.png">03　Beijing</a><br><sub>Click a cover for the full image　/　1086 × 1448 px　/　3:4 portrait PNG</sub></p>
+
+## 02 / Southern edition
+
+Follow a pair of riverbanks in Shanghai, then look up from the kite lawn towards the towers of Shenzhen. In Guangzhou, there is time for tea by the Pearl River. End at West Lake in Hangzhou, where a causeway takes you out across the water.
+
+<p align="center">
+  <a href="examples/shanghai.png"><img width="24%" src="assets/gallery/shanghai.jpg" alt="Shanghai · The Huangpu River, the Bund and Lujiazui"></a>
+  <a href="examples/shenzhen.png"><img width="24%" src="assets/gallery/shenzhen.jpg" alt="Shenzhen · Lianhua Hill and central Futian"></a>
+  <a href="examples/guangzhou.png"><img width="24%" src="assets/gallery/guangzhou.jpg" alt="Guangzhou · The Pearl River, Canton Tower and Liede Bridge"></a>
+  <a href="examples/hangzhou.png"><img width="24%" src="assets/gallery/hangzhou.jpg" alt="Hangzhou · West Lake, Su Causeway and Leifeng Pagoda"></a>
+</p>
+
+<p align="center"><a href="examples/shanghai.png">04　Shanghai</a>　 · 　<a href="examples/shenzhen.png">05　Shenzhen</a>　 · 　<a href="examples/guangzhou.png">06　Guangzhou</a>　 · 　<a href="examples/hangzhou.png">07　Hangzhou</a><br><sub>Open any plate for the original · <a href="references/field-notes-south.md">Map notes and coordinates</a></sub></p>
+
 ## A closer look
 
 <p align="center"><img src="assets/details.jpg" width="100%" alt="Details from the three originals: market stalls in Tang County, lotus flowers in Baoding and a board game in Beijing"></p>
@@ -60,7 +73,7 @@ Python is only needed if you want to use the optional [transparent type layer he
 
 | Where to look | What to check | Reference |
 | :--- | :--- | :--- |
-| Hide the title | Recognise the place from one main landmark and one or two supporting features. Check directions and shorelines. | [Field notes and sources](references/field-notes.md) |
+| Hide the title | Recognise the place from one main landmark and one or two supporting features. Check directions and shorelines. | [North](references/field-notes.md) · [South](references/field-notes-south.md) |
 | Zoom in | Find three scenes and 15–20 miniature figures. Check that feet and wheels touch the ground, and hands meet objects. | [Figure counts by scene](examples/plates.json) |
 | Read the type | Check the Chinese title, English name, coordinates and short local phrase. Fix typos on a separate layer. | [Type layers](examples/layers) · [Lettering helper](references/lettering.md) |
 
