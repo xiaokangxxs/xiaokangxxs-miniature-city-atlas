@@ -1,0 +1,82 @@
+{
+  "size_px": [
+    1086,
+    1448
+  ],
+  "format": "PNG",
+  "ink": "#1f3536",
+  "fonts": {
+    "title": "Noto Serif CJK SC Regular",
+    "english_and_coordinates": "Lora Regular",
+    "note": "Ma Shan Zheng Regular"
+  },
+  "geometry": "Artistic compression. Each point is a local reference from the named provider, not a georeferenced base layer.",
+  "plates": [
+    {
+      "file": "tang-county.png",
+      "type_layer": "layers/tang-county.png",
+      "title": "唐县",
+      "name": "Tang County",
+      "lat": 38.748477,
+      "lon": 114.982968,
+      "point": "县城 · 高德地图",
+      "caption": "Tang County   38.75°N  114.98°E",
+      "note": "上庆都山走走吧",
+      "landmarks": [
+        "庆都山",
+        "尧母湖",
+        "唐尧古镇"
+      ],
+      "visible_figures": 15,
+      "scenes": {
+        "街口买早点": 5,
+        "水边过秤": 4,
+        "石阶登山": 6
+      }
+    },
+    {
+      "file": "baoding.png",
+      "type_layer": "layers/baoding.png",
+      "title": "保定",
+      "name": "Baoding",
+      "lat": 38.85906,
+      "lon": 115.49104,
+      "point": "直隶总督署 · Mapcarta",
+      "caption": "Baoding   38.86°N  115.49°E",
+      "note": "走，逛西大街去",
+      "landmarks": [
+        "直隶总督署",
+        "古莲花池",
+        "西大街街巷意象"
+      ],
+      "visible_figures": 15,
+      "scenes": {
+        "老街骑行、选物": 5,
+        "炉边买饼": 5,
+        "倚栏赏荷": 5
+      }
+    },
+    {
+      "file": "beijing.png",
+      "type_layer": "layers/beijing.png",
+      "title": "北京",
+      "name": "Beijing",
+      "lat": 39.91659,
+      "lon": 116.39078,
+      "point": "故宫片区 · Mapcarta",
+      "caption": "Beijing   39.92°N  116.39°E",
+      "note": "走，遛弯儿去",
+      "landmarks": [
+        "鼓楼",
+        "景山",
+        "故宫"
+      ],
+      "visible_figures": 16,
+      "scenes": {
+        "巷口买早点": 5,
+        "山前步行与推车": 5,
+        "树下对弈和骑车经过": 6
+      }
+    }
+  ]
+}

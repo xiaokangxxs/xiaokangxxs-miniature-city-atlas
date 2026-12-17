@@ -1,0 +1,4 @@
+interface:
+  display_name: "纸上微城 · Miniature City Atlas"
+  short_description: "给一个地名，把地标与街巷日常做成一张从纸质地图生长出来的微缩旅行封面。"
+  default_prompt: "用 $xiaokangxxs-miniature-city-atlas 为唐县制作一张微缩地图旅行封面。"
