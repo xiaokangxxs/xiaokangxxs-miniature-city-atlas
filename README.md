@@ -1,61 +1,73 @@
-<p align="right"><b>简体中文</b>　/　<a href="README.en.md">English</a></p>
+<p align="right"><strong>简体中文</strong>　/　<a href="README.en.md">English</a></p>
 
-<p align="center"><img src="assets/atlas.svg" width="100%" alt="纸上微城 · Miniature City Atlas"></p>
+<p align="center"><img src="assets/cover.jpg" width="100%" alt="纸上微城 · Miniature City Atlas。唐县、保定、北京，三张从纸质地图上长出的旅行封面"></p>
 
-<p align="center"><strong>只给一个地名，做一张从纸质地图上长出来的微缩旅行封面。</strong></p>
+<p align="center"><strong>把老家的名字发给 AI，收一张有屋檐、有街巷、有人过日子的微缩地图。</strong></p>
+<p align="center"><a href="SKILL.md">打开技能</a>　 · 　<a href="https://github.com/xiaokangxxs/xiaokangxxs-miniature-city-atlas/archive/refs/heads/main.zip">下载 ZIP</a>　 · 　<a href="references/field-notes.md">取景笔记</a>　 · 　<a href="references/lettering.md">中文排字</a></p>
+
+## 第一辑　从唐县出发
+
+第一张选了我的老家河北唐县。画面里最难安排的是一条路：从纸上印着的细线，走到湖边的早点摊，再顺着石阶上山。把这条路走通，整座小城就立起来了。
 
 <p align="center">
-  <a href="examples/tang-county.png"><img width="32%" src="examples/tang-county.png" alt="唐县微缩封面，取景庆都山、尧母湖与唐尧古镇"></a>
-  <a href="examples/baoding.png"><img width="32%" src="examples/baoding.png" alt="保定微缩封面，取景直隶总督署、古莲花池与西大街"></a>
-  <a href="examples/beijing.png"><img width="32%" src="examples/beijing.png" alt="北京微缩封面，取景鼓楼、景山与故宫"></a>
+  <a href="examples/tang-county.png"><img width="32%" src="examples/tang-county.png" alt="唐县 · 庆都山石阶沿着尧母湖落到唐尧古镇"></a>
+  <a href="examples/baoding.png"><img width="32%" src="examples/baoding.png" alt="保定 · 直隶总督署的院落与古莲花池的弧形岸线"></a>
+  <a href="examples/beijing.png"><img width="32%" src="examples/beijing.png" alt="北京 · 顺中轴从鼓楼望向景山、故宫"></a>
 </p>
 
-<p align="center"><a href="examples/tang-county.png">01　唐县</a>　 · 　<a href="examples/baoding.png">02　保定</a>　 · 　<a href="examples/beijing.png">03　北京</a></p>
+<p align="center"><a href="examples/tang-county.png">01　唐县</a>　 · 　<a href="examples/baoding.png">02　保定</a>　 · 　<a href="examples/beijing.png">03　北京</a><br><sub>点击看原图　/　1086 × 1448 px　/　3:4 竖幅 PNG</sub></p>
 
-<p align="center"><sub>点击封面看原图　/　1086 × 1448 px　/　3:4 竖幅　/　非测绘图</sub></p>
+## 试试你的家乡
 
-## 先试一张
-
-把 [SKILL.md](SKILL.md) 的正文复制到能生图、能看图的助手里，下一条消息只发地名：
+**纸上微城是一套给 AI 助手用的创作指令。** 把 [SKILL.md](SKILL.md) 的正文复制给能生成、查看图片的助手，下一条消息只发一个地名：
 
 ```text
 唐县
 ```
 
-也可以用 [Skills CLI](https://github.com/vercel-labs/skills) 安装，或[下载整个仓库](https://github.com/xiaokangxxs/xiaokangxxs-miniature-city-atlas/archive/refs/heads/main.zip)交给支持目录技能的助手。
+也可以换成一条街、一座岛或一处景区。助手会选取代表当地的景物，安排生活场景，生成、排字并检查一张完整封面。联网检索有助于核对地名、方位和坐标。仓库不含生图模型，不用在这里配置密钥。
+
+<details>
+<summary><strong>用命令行安装，或直接导入文件夹</strong></summary>
+
+使用 [Skills CLI](https://github.com/vercel-labs/skills)：
 
 ```bash
 npx skills add xiaokangxxs/xiaokangxxs-miniature-city-atlas
 ```
 
-选中「纸上微城」后，换成一座县城、一条街、一个岛或一处景区都可以。若同时装了多个技能，也可以显式指定：
+也可以[下载 ZIP](https://github.com/xiaokangxxs/xiaokangxxs-miniature-city-atlas/archive/refs/heads/main.zip)，解压后将含有 `SKILL.md` 的目录导入支持文件夹技能的助手。若助手支持显式调用，可以这样写：
 
 ```text
 $xiaokangxxs-miniature-city-atlas 北京
 ```
 
-地理核对需要可靠资料，联网时优先查当地政府、文旅机构和地标官网。图片由使用它的助手生成和检查，仓库不含生图模型，也不要求填写 API 密钥。
+只用技能不需要安装 Python。需要自己排字时，再看[透明字层制作方法](references/lettering.md)。
 
-## 同一张纸，三种看法
+</details>
 
-**唐县，沿湖走。** 唐尧古镇的早点摊刚冒起热气，旁边的小摊已经支起了秤。沿着尧母湖看过去，六个背着包的人，正一前一后往庆都山上走。
+## 把街角放大
 
-**保定，隔街看。** 直隶总督署的院落一进接一进，古莲花池的岸线却是弯的。两者之间，有人从炉边接过热饼。往街巷里再看一眼，还能找到一辆自行车。
+<p align="center"><img src="assets/details.jpg" width="100%" alt="三张原图局部：唐县早市，保定倚栏看荷，北京树下对弈"></p>
 
-**北京，顺着中轴看。** 从鼓楼向南，经过景山，才到故宫。山脚下有人推车，旁边大树底下，一盘棋还没下完。
+**唐县 · 早市**　锅里的热气刚冒上来，旁边的秤已经提起来了。再回到整张图里找找，山路上还有六个人。
 
-[取景笔记与坐标出处](references/field-notes.md)　·　[三张透明字层](examples/layers)　·　[排字数据](examples/plates.json)
+**保定 · 看荷**　古莲花池边的五个人，有人探身，有人背着手。换成一条直栏杆，就看不出这段池岸怎么转弯了。
 
-## 判断一张图好不好
+**北京 · 对弈**　从鼓楼到景山，再到故宫，视线一路向南。拐进胡同，一盘棋还没下完，两辆自行车已经过去了。
 
-**遮住地名。** 能不能从坡、岸线、街道和两三个地标认出地方？纸上的一条线，能不能顺着走到立体的路面？
+## 自己做图时，先看这三处
 
-**放大街角。** 看三件正在发生的小事：谁在做、手里有什么、与周围的街巷有什么关系。按区域安排 15 至 20 个模型人偶，逐个看脚、车轮、手和物件有没有接上。
+| 看哪里 | 怎么判断 | 参考 |
+| :--- | :--- | :--- |
+| 遮住地名 | 用一处主景、一两处配景交代地方特征。地标方向要对，内陆不添海。 | [方位与坐标出处](references/field-notes.md) |
+| 放大街巷 | 三处生活场景，15–20 个模型人偶。脚踩实、轮着地，手和物件能对上。 | [三张图的人物分布](examples/plates.json) |
+| 读一遍字 | 中文名、英文名与经纬度，再加一句本地日常话。错字改在独立图层上。 | [透明字层](examples/layers) · [排字工具](references/lettering.md) |
 
-**回到整张。** 左上只印中文地名、英文名与坐标，右下留一句街头能听到的话。字排错了就改字层，不让整条街跟着重画。
+三张样图均为 AI 创作，地形和距离经过艺术压缩。坐标是每个地方的参考点，不用于导航。发现地名、方位或译法有误，欢迎带上[原图和当地资料反馈](https://github.com/xiaokangxxs/xiaokangxxs-miniature-city-atlas/issues/new)。
 
-[完整制作规则](SKILL.md)　·　[可选排字助手](references/lettering.md)　·　[自动检查](tests/test_letterpress.py)
+## Star History
 
----
+[![纸上微城的 GitHub 星标记录，点击查看 Star History](assets/star-history.svg)](https://www.star-history.com/?repos=xiaokangxxs%2Fxiaokangxxs-miniature-city-atlas&type=date)
 
-<sub>纸上微城　/　<a href="https://github.com/xiaokangxxs">xiaokangxxs</a>　 · 　示例为 AI 创作，地形与距离经过艺术压缩，坐标仅作地点参考。</sub>
+<sub>图中只绘制实际采样值，首日只有一个点。点击图表查看 Star History。　<a href="https://github.com/xiaokangxxs/xiaokangxxs-miniature-city-atlas/stargazers">当前星标</a>　·　<a href="assets/stars.json">记录</a>　·　<a href="scripts/star_history.py">手动刷新</a>：<code>python3 scripts/star_history.py</code></sub>
